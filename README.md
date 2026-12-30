@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:112D4E,55:3F72AF,100:71C9CE&height=170&section=header&text=Maruf%20Ahammed&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI-powered%20web%20applications&descAlignY=58&descSize=15" alt="Maruf Ahammed" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:112D4E,100:3F72AF&height=170&section=header&text=Maruf%20Ahammed&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI-powered%20web%20applications&descAlignY=58&descSize=15" alt="Maruf Ahammed" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=900&color=3F72AF&center=true&vCenter=true&width=640&lines=Next.js+%C2%B7+NestJS+%C2%B7+TypeScript;PostgreSQL+%C2%B7+Prisma+%C2%B7+REST+APIs;Python+%C2%B7+PyTorch+%C2%B7+LLM+APIs" alt="Tech focus" />
 
@@ -102,17 +102,17 @@ GPS-based civic issue reporting app that helps citizens report local problems wi
 </div>
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=marufbytes&hide_border=true&background=112D4E&ring=71C9CE&fire=A6B1E1&currStreakLabel=DBE2EF&currStreakNum=FFFFFF&sideLabels=DBE2EF&sideNums=FFFFFF&dates=A6B1E1" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=marufbytes&hide_border=true&background=DBE2EF&ring=3F72AF&fire=71C9CE&currStreakLabel=112D4E&currStreakNum=112D4E&sideLabels=112D4E&sideNums=112D4E&dates=3F72AF" /><img src="https://streak-stats.demolab.com?user=marufbytes&hide_border=true&background=DBE2EF&ring=3F72AF&fire=71C9CE&currStreakLabel=112D4E&currStreakNum=112D4E&sideLabels=112D4E&sideNums=112D4E&dates=3F72AF" alt="Contribution streak" width="60%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=marufbytes&hide_border=true&background=1A1B27&ring=71C9CE&fire=FFFFFF&currStreakLabel=DBE2EF&currStreakNum=FFFFFF&sideLabels=DBE2EF&sideNums=FFFFFF&dates=A6B1E1" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=marufbytes&hide_border=true&background=FFFFFF&ring=3F72AF&fire=112D4E&currStreakLabel=112D4E&currStreakNum=112D4E&sideLabels=112D4E&sideNums=112D4E&dates=3F72AF" /><img src="https://streak-stats.demolab.com?user=marufbytes&hide_border=true&background=FFFFFF&ring=3F72AF&fire=112D4E&currStreakLabel=112D4E&currStreakNum=112D4E&sideLabels=112D4E&sideNums=112D4E&dates=3F72AF" alt="Contribution streak" width="60%" /></picture>
 </div>
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=marufbytes&bg_color=112D4E&color=DBE2EF&line=71C9CE&point=A6B1E1&area=true&area_color=3F72AF&hide_border=true" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=marufbytes&bg_color=DBE2EF&color=112D4E&line=3F72AF&point=71C9CE&area=true&area_color=A6B1E1&hide_border=true" /><img src="https://github-readme-activity-graph.vercel.app/graph?username=marufbytes&bg_color=DBE2EF&color=112D4E&line=3F72AF&point=71C9CE&area=true&area_color=A6B1E1&hide_border=true" alt="Contribution activity graph" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=marufbytes&bg_color=1A1B27&color=DBE2EF&line=71C9CE&point=FFFFFF&area=true&area_color=3F72AF&hide_border=true" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=marufbytes&bg_color=FFFFFF&color=112D4E&line=3F72AF&point=71C9CE&area=true&area_color=DBE2EF&hide_border=true" /><img src="https://github-readme-activity-graph.vercel.app/graph?username=marufbytes&bg_color=FFFFFF&color=112D4E&line=3F72AF&point=71C9CE&area=true&area_color=DBE2EF&hide_border=true" alt="Contribution activity graph" width="100%" /></picture>
 </div>
 
 <div align="center">
 
 Email is the fastest way to reach me: **marufahammed496@gmail.com**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:71C9CE,55:3F72AF,100:112D4E&height=90&section=footer" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3F72AF,55:112D4E,100:0D1117&height=90&section=footer" alt="" width="100%" />
 
 </div>
