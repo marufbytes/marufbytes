@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BA8D9,55:7EC8E3,100:A6B1E1&height=170&section=header&text=Maruf%20Ahammed&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI-powered%20web%20applications&descAlignY=58&descSize=15" alt="Maruf Ahammed" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BA8D9,55:7EC8E3,100:A6B1E1&height=170&section=header&text=Maruf%20Ahammed&fontSize=40&fontColor=243447&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI-powered%20web%20applications&descAlignY=58&descSize=15" alt="Maruf Ahammed" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=900&color=5BA8D9&center=true&vCenter=true&width=640&lines=Next.js+%C2%B7+NestJS+%C2%B7+TypeScript;PostgreSQL+%C2%B7+Prisma+%C2%B7+REST+APIs;Python+%C2%B7+PyTorch+%C2%B7+LLM+APIs" alt="Tech focus" />
 
@@ -98,7 +98,7 @@ GPS-based civic issue reporting app that helps citizens report local problems wi
 <div align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-commit-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/lang-commit-light.svg" /><img src="assets/lang-commit-light.svg" alt="Top Languages by Commit" width="32%" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-repo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/lang-repo-light.svg" /><img src="assets/lang-repo-light.svg" alt="Top Languages by Repo" width="32%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marufbytes&theme=tokyonight" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marufbytes&theme=default" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marufbytes&theme=default" alt="GitHub stats" width="32%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" /><img src="assets/stats-light.svg" alt="GitHub stats" width="32%" /></picture>
 </div>
 
 <div align="center">
