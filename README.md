@@ -1,27 +1,85 @@
 <div align="center">
 
-# Maruf Ahammed
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1f6feb,100:2ea043&height=170&section=header&text=Maruf%20Ahammed&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI-powered%20web%20applications&descAlignY=58&descSize=15" alt="Maruf Ahammed" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=2F81F7&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;Next.js+%C2%B7+NestJS+%C2%B7+TypeScript;AI-powered+web+applications" alt="Full-Stack Developer" />
-
-Final-year B.Sc. in CSE (Information Systems) at AIUB, Dhaka, Bangladesh.
-
-I build complete web products, from database and APIs to the interface people actually use, and I add practical AI features where they solve a real problem.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=900&color=2F81F7&center=true&vCenter=true&width=640&lines=Next.js+%C2%B7+NestJS+%C2%B7+TypeScript;PostgreSQL+%C2%B7+Prisma+%C2%B7+REST+APIs;Python+%C2%B7+PyTorch+%C2%B7+LLM+APIs" alt="Tech focus" />
 
 [Portfolio](https://marufbytes.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/marufbytes) &nbsp;·&nbsp; [Email](mailto:marufahammed496@gmail.com) &nbsp;·&nbsp; [X](https://x.com/Maruf_864)
 
 </div>
 
----
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### About
+
+Final-year B.Sc. in CSE (Information Systems) at AIUB, Dhaka.
+
+I build complete web products, from database design and APIs to the interface people actually use. My recent work mixes full-stack engineering with practical AI: Bangla/English issue triage, nutrition tracking for Bangladeshi food, and healthcare scheduling with a live queue.
+
+Open to software development and AI internship opportunities.
+
+</td>
+<td width="42%" valign="top">
+
+### Quick facts
+
+- **University:** AIUB, expected 2027
+- **CGPA:** 3.88/4.00, Dean's Honor List
+- **Focus:** Full-stack + applied AI
+- **Location:** Dhaka, Bangladesh
+- **Research:** Conference papers accepted and presented
+- **Currently:** Programming Hero, FDE-Minded Full Stack Engineering
+
+</td>
+</tr>
+</table>
 
 ### Featured projects
 
-| Project | Description |
-|---|---|
-| **[Fixora](https://github.com/marufbytes/fixora)** | AI-powered maintenance platform with role-based access control and Gemini-based Bangla/English issue triage. [Live site](https://fixora-flax-beta.vercel.app) |
-| **[CareFlow](https://github.com/marufbytes/careflow)** | Multi-branch healthcare appointment platform with doctor scheduling, patient booking, and a live queue. Next.js frontend, NestJS backend. |
-| **[MacroTracker BD](https://github.com/marufbytes/macrotrackerbd)** | AI nutrition tracker built for Bangladeshi food, with meal logging and progress charts. [Live demo](https://meal-calorie-calculator-lime.vercel.app) |
-| **[Civic-Tracker](https://github.com/marufbytes/civic-tracker)** | GPS-based civic issue reporting app that helps citizens report local problems with location data. [Live site](https://civic-tracker-tau.vercel.app) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Fixora](https://github.com/marufbytes/fixora)** · [Live site](https://fixora-flax-beta.vercel.app)
+
+AI-powered maintenance platform with role-based access control and Gemini-based Bangla/English issue triage.
+
+`Next.js` `TypeScript` `Prisma` `Gemini API`
+
+</td>
+<td width="50%" valign="top">
+
+**[CareFlow](https://github.com/marufbytes/careflow)**
+
+Multi-branch healthcare appointment platform with doctor scheduling, patient booking, and a live queue.
+
+`Next.js` `NestJS` `PostgreSQL` `Prisma`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[MacroTracker BD](https://github.com/marufbytes/macrotrackerbd)** · [Live demo](https://meal-calorie-calculator-lime.vercel.app)
+
+AI nutrition tracker built for Bangladeshi food, with meal logging and progress charts.
+
+`TypeScript` `React` `AI` `Charts`
+
+</td>
+<td width="50%" valign="top">
+
+**[Civic-Tracker](https://github.com/marufbytes/civic-tracker)** · [Live site](https://civic-tracker-tau.vercel.app)
+
+GPS-based civic issue reporting app that helps citizens report local problems with location data.
+
+`Next.js` `TypeScript` `GPS` `Maps`
+
+</td>
+</tr>
+</table>
 
 ### Tech stack
 
@@ -29,23 +87,32 @@ I build complete web products, from database and APIs to the interface people ac
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,nestjs,postgres,prisma,python,pytorch,git,github,vercel" alt="Tech stack" />
 </div>
 
-- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
-- **Backend:** Node.js, NestJS, REST APIs, PostgreSQL, Prisma
-- **AI / ML:** Python, PyTorch, computer vision, NLP, Gemini and LLM APIs
+| Area | Tools |
+|---|---|
+| Frontend | React, Next.js, TypeScript, Tailwind CSS |
+| Backend | Node.js, NestJS, REST APIs, PostgreSQL, Prisma |
+| AI / ML | Python, PyTorch, computer vision, NLP, Gemini and LLM APIs |
 
-### Highlights
+### Languages and activity
 
-- Dean's Honor List at AIUB, CGPA 3.88/4.00, expected graduation 2027
-- Conference papers accepted and presented, with further manuscripts under review
-- Currently in Programming Hero's FDE-Minded Full Stack Engineering program
-
-### GitHub activity
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=marufbytes&theme=tokyonight" alt="Most used languages by commits" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=marufbytes&theme=tokyonight" alt="Repositories per language" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marufbytes&theme=tokyonight" alt="GitHub stats" width="32%" />
+</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=marufbytes&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marufbytes&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
 </div>
 
-### Contact
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marufbytes&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" width="100%" />
+</div>
 
-Open to software development and AI internship opportunities. Email is the fastest way to reach me: **marufahammed496@gmail.com**
+<div align="center">
+
+Email is the fastest way to reach me: **marufahammed496@gmail.com**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea043,55:1f6feb,100:0d1117&height=90&section=footer" alt="" width="100%" />
+
+</div>
